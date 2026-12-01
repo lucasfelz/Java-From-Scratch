@@ -27,6 +27,15 @@ public class Switch2 {
                 break;
         }
 
+        ou mesmo:
+        switch (nota) {
+            case 10:
+            case 9:
+                conceito = "A";
+                break;
+        }
+
+
         Em java nao tem range para case, temos que descrever explicitamente todos os valores.
          */
 
