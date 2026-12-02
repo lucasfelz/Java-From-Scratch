@@ -1,10 +1,13 @@
+/* terminar!
 import java.util.Scanner;
 
-public class exercicio2Controle {
+public class CalcularBissexto {
     static void main(String[] args) {
-        /*
+        */
+/*
         Criar um programa que informa se o ano atual é ano bissexto;
-         */
+         *//*
+
 
         while (true) {
 
@@ -40,3 +43,4 @@ public class exercicio2Controle {
         }
     }
 }
+*/

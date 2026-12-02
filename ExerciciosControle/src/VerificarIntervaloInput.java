@@ -2,7 +2,7 @@ package ExerciciosControle;
 
 import java.util.Scanner;
 
-public class exercicio1Controle {
+public class VerificarIntervaloInput {
     static void main(String[] args) {
         /*
        Criar um programa que receba um número e verifique se ele está entre 0 e 10 e é par;
