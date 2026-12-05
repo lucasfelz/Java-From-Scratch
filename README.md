@@ -1,5 +1,4 @@
 # Java-From-Scratch
-# Java-From-Scratch
 
 A hands-on learning log of core Java, written by hand with no frameworks and no build tool. Each folder is a topic with code I wrote while working through it.
 
